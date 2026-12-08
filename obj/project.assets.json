@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Acer\\Desktop\\Year 3\\C#\\week2\\VariablesAndDatatypes\\VariablesAndDatatypes.csproj",
+      "projectUniqueName": "C:\\Users\\Acer\\Desktop\\Year 3\\C#\\week2-new\\Application-Development-week2\\VariablesAndDatatypes.csproj",
       "projectName": "VariablesAndDatatypes",
-      "projectPath": "C:\\Users\\Acer\\Desktop\\Year 3\\C#\\week2\\VariablesAndDatatypes\\VariablesAndDatatypes.csproj",
+      "projectPath": "C:\\Users\\Acer\\Desktop\\Year 3\\C#\\week2-new\\Application-Development-week2\\VariablesAndDatatypes.csproj",
       "packagesPath": "C:\\Users\\Acer\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Acer\\Desktop\\Year 3\\C#\\week2\\VariablesAndDatatypes\\obj\\",
+      "outputPath": "C:\\Users\\Acer\\Desktop\\Year 3\\C#\\week2-new\\Application-Development-week2\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Acer\\AppData\\Roaming\\NuGet\\NuGet.Config"
